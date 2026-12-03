@@ -1,5 +1,4 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -12,30 +11,25 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
-
-### STEP-2:
-Select sketch option and choose create sketch
-
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
-
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+1. Open Autodesk Fusion 360 and create a new design.
+2. Select the XY plane and click on Create Sketch.
+3. Draw a rectangle of 30 mm x 30 mm using the Rectangle tool.
+<img width="727" height="647" alt="Screenshot 2026-12-03 221904" src="https://github.com/user-attachments/assets/129eee2e-a147-4f7d-af6a-43706e4af5b9" />
+4. Finish the sketch and use the Extrude command to give a thickness of 4 mm to the tabletop.
+5. Select the bottom face of the tabletop and create a new sketch.
+6. Draw four squares of 2 mm x 2 mm at the four corners of the tabletop.
+7. Finish the sketch and select all four square profiles.
+8. Use the Extrude command and set the height of the legs to 30 mm in the downward direction.
+9. Select Join as the operation to combine the legs with the tabletop.
+10. Check that all four legs are properly connected to the tabletop.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="715" height="718" alt="Screenshot 2026-12-03 221926" src="https://github.com/user-attachments/assets/084dc8b7-2667-41f9-b4d9-da3ed5ed1cf8" />
+
+<img width="1067" height="760" alt="Screenshot 2026-12-03 222231" src="https://github.com/user-attachments/assets/cc42c348-6185-4aa7-b5e9-d9965e63cda5" />
 
 
 ## RESULT:
