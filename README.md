@@ -14,7 +14,9 @@ To create orthographic view of given 3D model
 1. Open Autodesk Fusion 360 and create a new design.
 2. Select the XY plane and click on Create Sketch.
 3. Draw a rectangle of 30 mm x 30 mm using the Rectangle tool.
+
 <img width="727" height="647" alt="Screenshot 2026-12-03 221904" src="https://github.com/user-attachments/assets/129eee2e-a147-4f7d-af6a-43706e4af5b9" />
+
 4. Finish the sketch and use the Extrude command to give a thickness of 4 mm to the tabletop.
 5. Select the bottom face of the tabletop and create a new sketch.
 6. Draw four squares of 2 mm x 2 mm at the four corners of the tabletop.
